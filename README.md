@@ -1,5 +1,11 @@
 # Astro Starter Kit: Basics
 
+## What to inspect in this exercise
+
+The [home page](src/pages/index.astro) renders the starter link grid with [Card.astro](src/components/Card.astro). Each card takes a title, body and destination; the page owns the grid. A separate [Sass scaffold](src/assets/images/styles/) is present under `src/assets/images/styles/`, rather than directly under `src/assets/styles/`.
+
+Run `npm ci` and `npm run dev`. A quick local check is to edit one card's title in the home page and confirm that only that card changes; run `npm run build` before sharing the result.
+
 ```
 npm create astro@latest -- --template basics
 ```
