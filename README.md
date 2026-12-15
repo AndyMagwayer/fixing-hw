@@ -1,3 +1,9 @@
+## Check the generated homepage
+
+The starter homepage imports `Layout.astro` and `Card.astro`. After changing card content, run `npm run build` and `npm run preview`; check the rendered card text and links in the generated page, not only in the source.
+
+**Source to inspect:** [`src/pages/index.astro`](src/pages/index.astro), [`package.json`](package.json).
+
 # Astro Starter Kit: Basics
 
 ```
