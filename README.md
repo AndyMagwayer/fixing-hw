@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Test card feedback with the keyboard
+
+The linked card in [Card.astro](src/components/Card.astro) applies the same visual state through `:hover` and `:focus-within`. Tab to a card’s anchor and compare its highlight with mouse hover; keep the keyboard state when restyling the component.
