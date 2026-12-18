@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Change the page summary independently of the title
+
+[Layout.astro](src/layouts/Layout.astro) reads the browser title from a prop, but the description is a literal `Astro description` in the head. If adapting the starter for a new site, update the description separately or pass it as another prop. Inspect generated page source to confirm the distinction.
