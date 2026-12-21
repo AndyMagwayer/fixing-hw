@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Trace the gradient design token
+
+[Layout.astro](src/layouts/Layout.astro) defines `--accent-gradient`. Both the introductory text and [Card.astro](src/components/Card.astro) refer to it in their own styles. Change the shared token for a site-wide palette update; override an individual component if only its treatment should change.
