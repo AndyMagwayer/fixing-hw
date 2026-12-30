@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Check the card grid at very narrow widths
+
+The starter [home page](src/pages/index.astro) defines `repeat(auto-fit, minmax(24ch, 1fr))` for the link-card grid and gives `main` horizontal padding. The auto-fit layout reduces the number of columns as the viewport narrows, but the minimum track size remains 24 characters. When embedding the starter in a narrow panel, check that the available inner width can hold at least one track, including the main padding.
