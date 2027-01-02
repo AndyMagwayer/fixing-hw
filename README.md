@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Respect reduced motion in the card treatment
+
+[Card.astro](src/components/Card.astro) animates background position and heading color for 0.6 seconds. A reduced-motion adaptation can keep the visible hover and keyboard-focus states while removing their transitions under `prefers-reduced-motion: reduce`. Compare the same card with both preference settings; the final focus highlight should remain.
